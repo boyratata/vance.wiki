@@ -18,7 +18,7 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
 
 - Adding custom mods(#) [➔](#adding-custom-mods)
 - A guide to FastFlags(#) [➔](#a-guide-to-fastflags)
-- What is activity tracking?(#) [➔](#what-is-activity-tracking)
+- rounded corners?(#) [➔](https://github.com/boyratata/vance/wiki/rounded-corners%3F)
 - Information on Roblox app localization(#) [➔](#information-on-roblox-app-localization)
 
 ## Help and Information
