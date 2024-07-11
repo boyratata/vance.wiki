@@ -42,7 +42,8 @@ class RoundedWidget(QtWidgets.QWidget):
     def rounded_mask(self, size, radius):
         path = QtGui.QPainterPath()
         path.addRoundedRect(QtCore.QRectF(0, 0, size.width(), size.height()), radius, radius)
-        return QtGui.QRegion(path.toFillPolygon().toPolygon())```
+        return QtGui.QRegion(path.toFillPolygon().toPolygon())
+```
 
 ```css
 /* Example CSS for rounded corners */
