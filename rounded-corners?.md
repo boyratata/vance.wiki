@@ -10,9 +10,9 @@ This section provides an overview of how rounded corners are implemented in your
 
 ## Implementation Details
 
-- [Using PySide6](#) [➔](#using-pyside6)
-- [CSS Styling](#) [➔](#css-styling)
-- [Handling Different Resolutions](#) [➔](#handling-different-resolutions)
+- Using PySide6[➔](#using-pyside6)
+- CSS Styling[➔](#css-styling)
+- Handling Different Resolutions [➔](#handling-different-resolutions)
 
 ### Using PySide6
 
