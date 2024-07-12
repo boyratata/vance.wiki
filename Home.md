@@ -10,7 +10,7 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
 
 ## Guides
 
-- how to open menu(#) [➔](#open-menu)
+- how to open menu(#) [➔](https://github.com/boyratata/vance/wiki/how-to-open)
 - Uninstalling Vance(#) [➔](https://github.com/boyratata/vance/wiki/uninstall)
 
 ## Feature Documentation
@@ -18,8 +18,3 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
 - Adding New Songs(#) [➔](#adding-custom-mods)
 - Discord rich presence?(#) [➔](https://github.com/boyratata/vance/wiki/Discord-rich-presence)
 - rounded corners?(#) [➔](https://github.com/boyratata/vance/wiki/rounded-corners%3F)
-
-
-#open-menu
-
-[![Alt Text](https://img.youtube.com/vi/asvyoAYVugI/0.jpg)](https://www.youtube.com/watch?v=asvyoAYVugI)
