@@ -14,8 +14,8 @@ Thank you for trying Vance. If you wish to uninstall the application, please fol
 
 2. **MacOS:**
    - Open Finder and navigate to the "Applications" folder.
-   - Find [Your App Name] in the list of applications.
-   - Drag [Your App Name] to the Trash.
+   - Find Vance in the list of applications.
+   - Drag Vance to the Trash.
    - Right-click on the Trash icon and select "Empty Trash" to complete the uninstallation.
 
 3. **Linux:**
