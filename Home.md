@@ -4,9 +4,9 @@
 
 Admin edited this 20 times
 
-## Welcome
+## Welcome to the Vance Wiki
 
-Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstrap and how to use it to its full potential, as well as addressing any common problems or other information.
+Welcome to the Vance Wiki! This Wiki contains help topics for using Vance and how to maximize its features, as well as addressing any common problems or providing additional information.
 
 ## Guides
 
