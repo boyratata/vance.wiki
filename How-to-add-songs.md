@@ -14,7 +14,7 @@ Make sure the Vance app is running on your computer. The main window should look
 
 In the top-right corner of the Vance app, you'll find several buttons. Locate and click the upload button, which looks like this:
 
-![Upload Button](#)
+![Upload Button](https://github.com/boyratata/img/blob/main/simple.PNG)
 
 ## Step 3: Select the MP3 File
 
