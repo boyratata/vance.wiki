@@ -3,7 +3,7 @@
 Welcome to Vance! To get started, please follow these steps:
 
 1. **Watch this video tutorial for instructions on how to open [Your App Name]:**
-   [![Open Vance(https://img.youtube.com/vi/asvyoAYVugI/0.jpg)](https://www.youtube.com/watch?v=asvyoAYVugI)
+   [![Open Vance](https://img.youtube.com/vi/asvyoAYVugI/0.jpg)](https://www.youtube.com/watch?v=asvyoAYVugI)
 
 2. **Alternatively, follow these general steps:**
    - Launch [Your App Name] by double-clicking on the application icon.
