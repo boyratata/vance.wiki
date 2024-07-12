@@ -26,7 +26,7 @@ A file dialog will open, allowing you to select the MP3 file you want to upload.
 
 Once you select an MP3 file, it will be automatically copied to the app's upload directory. You will see the song listed in the Vance app's song list, like this:
 
-![Song List](#)
+![Song List](https://github.com/boyratata/img/blob/main/list.PNG)
 
 ## Step 5: Play the Uploaded Song
 
