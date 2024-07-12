@@ -16,7 +16,7 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
 
 ## Feature Documentation
 
-- Adding custom mods(#) [➔](#adding-custom-mods)
-- Discord rich presence?(#) [➔](#a-guide-to-fastflags)
+- Adding New Songs(#) [➔](#adding-custom-mods)
+- Discord rich presence?(#) [➔](https://github.com/boyratata/vance/wiki/Discord-rich-presence)
 - rounded corners?(#) [➔](https://github.com/boyratata/vance/wiki/rounded-corners%3F)
 
