@@ -32,7 +32,7 @@ Once you select an MP3 file, it will be automatically copied to the app's upload
 
 To play the uploaded song, simply click on the song title in the list. The app will start playing the song, and the song details will be updated in the app's interface.
 
-![Playing Song](https://github.com/boyratata/img/blob/main/2024-07-12%2015-07-44.mp4)
+![Playing Song](https://raw.githubusercontent.com/boyratata/img/main/2024-07-12%2015-07-44.mp4)
 
 ## Step-by-Step Code Explanation
 
