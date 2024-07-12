@@ -32,7 +32,7 @@ Once you select an MP3 file, it will be automatically copied to the app's upload
 
 To play the uploaded song, simply click on the song title in the list. The app will start playing the song, and the song details will be updated in the app's interface.
 
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/dO4W26b" data-context="false" ><a href="//imgur.com/a/dO4W26b"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+[![Alt Text](https://img.youtube.com/vi/gxc9pIVW_bo/0.jpg)](https://www.youtube.com/watch?v=gxc9pIVW_bo)
 
 ## Step-by-Step Code Explanation
 
