@@ -2,7 +2,7 @@
 
 # Home
 
-pizzaboxer edited this page yesterday · 75 revisions
+Admin edited this 20 times
 
 ## Welcome
 
@@ -10,9 +10,8 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
 
 ## Guides
 
-- Opening the Bloxstrap menu(#) [➔](#opening-the-bloxstrap-menu)
-- Switching between Roblox and Bloxstrap(#) [➔](#switching-between-roblox-and-bloxstrap)
-- Uninstalling Bloxstrap(#) [➔](#uninstalling-bloxstrap)
+- how to open menu(#) [➔](#open-menu)
+- Uninstalling Vance(#) [➔](#uninstall-Vance)
 
 ## Feature Documentation
 
@@ -20,3 +19,12 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
 - Discord rich presence?(#) [➔](https://github.com/boyratata/vance/wiki/Discord-rich-presence)
 - rounded corners?(#) [➔](https://github.com/boyratata/vance/wiki/rounded-corners%3F)
 
+
+#open-menu
+
+[![Alt Text](https://img.youtube.com/vi/asvyoAYVugI/0.jpg)](https://www.youtube.com/watch?v=asvyoAYVugI)
+
+
+#uninstall-Vance
+
+[![Alt Text](https://img.youtube.com/vi/S2rQIyBPBI0/0.jpg)](https://www.youtube.com/watch?v=S2rQIyBPBI0)
