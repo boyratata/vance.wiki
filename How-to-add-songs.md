@@ -20,7 +20,7 @@ In the top-right corner of the Vance app, you'll find several buttons. Locate an
 
 A file dialog will open, allowing you to select the MP3 file you want to upload. Navigate to the location on your computer where the MP3 file is stored, select it, and click "Open".
 
-![File Dialog](#)
+![File Dialog](https://github.com/boyratata/img/blob/main/ccc.PNG)
 
 ## Step 4: Confirm Upload
 
