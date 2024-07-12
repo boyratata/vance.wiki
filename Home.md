@@ -11,7 +11,7 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
 ## Guides
 
 - how to open menu(#) [➔](#open-menu)
-- Uninstalling Vance(#) [➔](#uninstall-Vance)
+- Uninstalling Vance(#) [➔](https://github.com/boyratata/vance/wiki/uninstall)
 
 ## Feature Documentation
 
@@ -23,8 +23,3 @@ Welcome to the Bloxstrap Wiki! This Wiki contains help topics for using Bloxstra
 #open-menu
 
 [![Alt Text](https://img.youtube.com/vi/asvyoAYVugI/0.jpg)](https://www.youtube.com/watch?v=asvyoAYVugI)
-
-
-#uninstall-Vance
-
-[![Alt Text](https://img.youtube.com/vi/S2rQIyBPBI0/0.jpg)](https://www.youtube.com/watch?v=S2rQIyBPBI0)
