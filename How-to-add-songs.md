@@ -8,7 +8,7 @@ Sure, let's start over and make it clear from the beginning. Here is a complete 
 
 Make sure the Vance app is running on your computer. The main window should look something like this:
 
-![Vance App Main Window](#)
+![Vance App Main Window](https://github.com/boyratata/img/blob/main/img.png)
 
 ## Step 2: Access the Upload Feature
 
@@ -94,7 +94,7 @@ If you encounter any issues during the upload process, here are a few things to 
 
 - Ensure the MP3 file format is correct.
 - Make sure the file path does not contain special characters.
-- Verify that the `uploaded_songs` directory has the correct permissions.
+- Verify that the `uploaded songs` directory has the correct permissions.
 
 If the problem persists, refer to the console output for error messages, which will provide more details on what went wrong.
 
